@@ -1,0 +1,2 @@
+# GidiX.Tex
+GidiXBusiness 
