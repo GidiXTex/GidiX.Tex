@@ -1,3 +1,5 @@
+Hi 👋🏻 there
+
 💬Ask me about improving your team or personal dev skills - get started with devBetter, Dometrain, and Pluralsight
 
 📫How to reach me: Blog Contact Form
